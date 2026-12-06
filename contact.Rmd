@@ -12,10 +12,9 @@ output: html_document
 
 <br><br><br><br><br><br>
 
-#### **Young Keun Yang**
-##### M.A. Candidate in Statistics | University of South Florida 
+#### **Young Keun Yang**, Statistical Data Analyst
+#####  Statistics M.A. | University of South Florida 
 
 
 📍 Tampa Bay Area, FL <br>
-📱 (813) 618 - 0645 <br>
-✉️ [datascientist.young@gmail.com](mailto: datascientist.young@gmail.com) <br>
+✉️ [yk.yang00@gmail.com](mailto: yk.yang00@gmail.com) <br>
